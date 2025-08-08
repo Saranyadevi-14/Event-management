@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Layout</title>
+      <link href="https://fonts.googleapis.com/css2?family=Rokkitt:wght@500;700&display=swap" rel="stylesheet">
+      <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">   
+<style>
+  body {
+    font-family: 'Georgia', serif;
+    margin: 0;
+    padding: 20px;
+  }
+
+  h1{
+    text-align: center;
+    color: #4b003b;
+    font-size: 40px;
+  }
+.menu-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* Always 2 cards per row */
+  gap: 30px;
+  justify-content: center;
+  padding-left: 40px;
+}
+
+  .menu-section {
+    background: #e8d6e8;
+    border-radius: 20px;
+    padding: 25px;
+    height: 650px; /* Increased height for more space */
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    margin-bottom: 20px;
+    padding-left: 40px;
+    margin-left: 20px;
+    margin-right: 20px;
+  }
+
+  .menu-title {
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+    color: #4b003b;
+    margin-bottom: 20px;
+  }
+
+  .menu-content {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 25px;
+  }
+
+  /* Shape styles */
+  .rounded-rect {
+    width: 160px;
+    height: 140px;
+    border-radius: 20px;
+    object-fit: cover;
+  }
+  .oval {
+    width: 160px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+
+  .menu-text {
+    flex: 1;
+  }
+
+  .menu-subtitle {
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #4b003b;
+  }
+
+  .menu-text p {
+    margin: 0;
+    font-size: 20px;
+    color: #4b003b;
+    line-height: 1.6;
+  }
+@media (max-width: 1024px) {
+  .menu-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  .menu-section {
+    height: auto; /* Let it expand naturally */
+    padding: 20px;
+  }
+  .menu-title {
+    font-size: 26px;
+  }
+  .menu-subtitle {
+    font-size: 22px;
+  }
+  .menu-text p {
+    font-size: 18px;
+  }
+  .rounded-rect {
+    width: 140px;
+    height: 120px;
+  }
+  .oval {
+    width: 120px;
+    height: 90px;
+  }
+}
+
+/* Mobile - 1 per row */
+@media (max-width: 768px) {
+  .menu-container {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .menu-section {
+    height: auto;
+    padding: 15px;
+  }
+  .menu-title {
+    font-size: 24px;
+  }
+  .menu-subtitle {
+    font-size: 20px;
+  }
+  .menu-text p {
+    font-size: 16px;
+  }
+  .rounded-rect {
+    width: 120px;
+    height: 100px;
+  }
+  .oval {
+    width: 100px;
+    height: 80px;
+  }
+}
+</style>
+</head>
+<body>
+
+   <header class="navbar">
+    <div class="logo">
+      <img src="images/logo.png" alt="Logo">
+    </div>
+
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="events.html" class="active">Events</a>
+      <a href="about.html">About Us</a>
+      <a href="vendor.html">Become a Vendor</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+
+    <div class="top-icons">
+      <div class="search-box">
+        <label>Search....</label>
+        <i class="fas fa-search"></i>
+      </div>
+     <a href="login.html"> <i class="fas fa-user-circle user-icon"></i></a>
+    </div>
+  </header>
+  <h1>Vegetarian Dishes</h1>
+<div class="menu-container">
+
+  <!-- Card 1 -->
+  <div class="menu-section">
+    <div class="menu-title">Breakfast</div>
+
+    <div class="menu-content">
+      <img src="images/veg1.jpg" alt="Idly" class="rounded-rect">
+      <div class="menu-text">
+        <div class="menu-subtitle">Main Dishes</div>
+        <p>Idly - Sambar<br>Pongal<br>Uppuma</p>
+      </div>
+    </div>
+
+    <div class="menu-content">
+      <img src="images/veg2.jpeg" alt="Poori" class="oval">
+      <div class="menu-text">
+        <p>Puttu kadalai kari<br>Idiyappam Kuruma<br> Poori Masala<br>Dosa Varieties</p>
+      </div>
+    </div>
+
+    <div class="menu-content">
+      <img src="images/veg3.jpeg" alt="Kesari" class="rounded-rect">
+      <div class="menu-text">
+        <div class="menu-subtitle">Sweets</div>
+        <p>Pinapple Kesari<br>Carrot Halwa<br>Mysore pak<br> Jilebi<br> Laddu Boonthi</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Card 2 -->
+  <div class="menu-section">
+    <div class="menu-title">Lunch</div>
+
+    <div class="menu-content">
+      <img src="images/veglunch1.jpeg" alt="Briyani" class="oval">
+      <div class="menu-text">
+        <div class="menu-subtitle">Main Dishes</div>
+        <p>Veg Briyani<br>Rice<br>Sambar</p>
+      </div>
+    </div>
+
+    <div class="menu-content">
+      <img src="images/veglunch2.jpg" alt="Meals" class="oval">
+      <div class="menu-text">
+        <p>Vathal Kulambu<br>Rasam<br>Curd <br> 2 Poriyal<br>Pcikle</p>
+      </div>
+    </div>
+
+    <div class="menu-content">
+      <img src="images/veglunch3.jpg" alt="Sweet" class="rounded-rect">
+      <div class="menu-text">
+        <div class="menu-subtitle">Sweets</div>
+               <p>Pinapple Kesari<br>Carrot Halwa<br>Mysore pak<br> Jilebi<br> Laddu Boonthi</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Card 3 -->
+  <div class="menu-section">
+    <div class="menu-title">Lunch</div>
+
+    <div class="menu-content">
+      <img src="images/ve1.jpg" alt="Parota" class="rounded-rect">
+      <div class="menu-text">
+        <div class="menu-subtitle">Main Dishes</div>
+        <p>Parrota or Chilli Parota<br>Veg Kuruma<br> Mini Idly - Sambar</p>
+      </div>
+    </div>
+
+    <div class="menu-content">
+      <img src="images/ve2.jpeg" alt="Idiyappam" class="oval">
+      <div class="menu-text">
+        <p>Idiyappam Kari<br>Chappathi Gravy<br>Curd Rice <br>Uthappam</p>
+      </div>
+    </div>
+
+    <div class="menu-content">
+      <img src="images/ve3.jpg" alt="Jamun" class="rounded-rect">
+      <div class="menu-text">
+        <div class="menu-subtitle">Sweets</div>
+        <p>Mysore Pak<br>Gulub Jamun</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Card 4 -->
+  <div class="menu-section">
+    <div class="menu-title">Middle Snacks & Drinks</div>
+
+    <div class="menu-content">
+      <img src="images/vegs1.jfif" alt="Tea" class="rounded-rect">
+      <div class="menu-text">
+        <div class="menu-subtitle">Drinks</div>
+        <p>Masala Tea<br>Filter Coffee<br>Badam Milk<br>Juices</p>
+      </div>
+    </div>
+
+    <div class="menu-content">
+      <img src="images/ve3.jpg" alt="Jamun" class="rounded-rect">
+      <div class="menu-text">
+        <div class="menu-subtitle">Snacks</div>
+        <p>Masal Bonda<br>Cakes<br>Biscuits<br>Bajji</p>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+  <footer class="footer">
+    <div class="footer-container">
+
+      <!-- Column 1: Logo -->
+      <div class="footer-column">
+        <img src="images/logo.png" alt="Logo" class="logo" />
+      </div>
+
+      <!-- Column 2: Navigation Links -->
+      <div class="footer-column">
+        <ul>
+          <li><a href="#" style="color: white; text-decoration: none;">Home</a></li>
+          <li><a href="#" style="color: white; text-decoration: none;">Events</a></li>
+          <li><a href="#" style="color: white; text-decoration: none;">Become a Vector</a></li>
+          <li><a href="#" style="color: white; text-decoration: none;">About Us</a></li>
+          <li><a href="#" style="color: white; text-decoration: none;">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Services -->
+      <div class="footer-column">
+        <ul>
+          <li>Our Services</li>
+          <li>Wedding Events</li>
+          <li>Corporate Events</li>
+          <li>Entertainment Events</li>
+          <li>Sports Events</li>
+          <li>All Type Of Family Events</li>
+        </ul>
+      </div>
+
+      <!-- Column 4: Image -->
+      <div class="footer-column">
+        <img src="images/footer image.jpg" alt="Footer Image" class="footer-image" />
+      </div>
+
+      <!-- Column 5: Contact Info -->
+      <div class="footer-column">
+        <h3>Contact:</h3>
+        <ul>
+          <li><i class="fas fa-location-dot"></i>21, Amman Nagar,<br>RMK Road, Karur-26</li>
+          <li><i class="fas fa-phone"></i>Phone: +921556214566</li>
+          <li><i class="fas fa-envelope"></i>E-mail: Funnerevent.in</li>
+        </ul>
+        <h3>Get in Touch</h3>
+        <div class="social-icons">
+          <img src="images/whats-icon.jpg" alt="WhatsApp" />
+          <img src="images/you-icon.png" alt="YouTube" />
+          <img src="images/insta-icon.jpg" alt="Instagram" />
+          <img src="images/fb-icon.png" alt="Facebook" />
+        </div>
+      </div>
+
+    </div>
+  </footer>
+</body>
+</html>

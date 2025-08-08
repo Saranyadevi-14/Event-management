@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Login Page</title>
+  <link href="https://fonts.googleapis.com/css2?family=Rokkitt:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body, html {
+      height: 100%;
+      font-family: 'Rokkitt', serif;
+    }
+
+    body {
+      background: url('images/login2.jpg') no-repeat center center fixed;
+      background-size: cover;
+    }
+
+    .navbar {
+  background-color: #40002e;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 30px;
+  border-radius: 25px;
+  
+}
+
+.logo img {
+  height: 100px;
+  width: 100px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 17px;
+}
+
+.nav-links a:hover {
+  color: red;
+}
+
+.nav-links a.active {
+  color: #7CFC00;
+}
+
+
+/* Tablet View (768px to 1024px) */
+@media (max-width: 1024px) and (min-width: 768px) {
+  .navbar {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 10px 20px;
+  }
+
+  .logo img {
+    height: 80px;
+    width: 100px;
+  }
+
+  .nav-links {
+    gap: 20px;
+  }
+
+  .nav-links a {
+    font-size: 16px;
+  }
+}
+
+
+/* Mobile View (up to 767px) */
+@media (max-width: 767px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 15px;
+    gap: 15px;
+  }
+
+  .logo img {
+    height: 60px;
+    width: 80px;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+  }
+
+  .nav-links a {
+    font-size: 15px;
+  }
+}
+
+.top-icons {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.search-box {
+  border-radius: 20px;
+  padding: 10px 45px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: white;
+  border: 2px solid white;
+}
+
+.search-box input {
+  border: none;
+  outline: none;
+  font-size: 15px;
+  
+}
+
+.search-box i {
+  color: white;
+}
+
+.user-icon {
+  font-size: 24px;
+  color: white;
+}
+/* Large Devices (Laptop & Desktop) */
+@media screen and (min-width: 1025px) {
+  .top-icons {
+    gap: 20px;
+  }
+
+  .search-box input {
+    width: 200px;
+    font-size: 16px;
+  }
+
+  .user-icon {
+    font-size: 28px;
+  }
+}
+
+/* Medium Devices (Tablet) */
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+  .top-icons {
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+
+  .search-box input {
+    width: 150px;
+    font-size: 14px;
+  }
+
+  .user-icon {
+    font-size: 22px;
+  }
+}
+
+/* Small Devices (Mobile) */
+@media screen and (max-width: 767px) {
+  .top-icons {
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    align-items: flex-start;
+    margin-top: 10px;
+  }
+
+  .search-box {
+    width: 50%;
+    padding: 5px 10px;
+  }
+
+  .search-box input {
+    width: 100%;
+    font-size: 14px;
+  }
+
+  .user-icon {
+    font-size: 20px;
+  }
+}
+
+
+    /* MAIN CONTAINER */
+    .container {
+      display: flex;
+      min-height: 80vh;
+      padding: 50px;
+      background-color: rgba(202, 165, 194, 0.85);
+    }
+
+    .left-panel, .right-panel {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .left-panel {
+      align-items: center;
+      color: #421b3c;
+      text-align: center;
+    }
+
+    .left-panel h1 {
+      font-size: 40px;
+      margin-bottom: 20px;
+    }
+
+    .left-panel p {
+      font-size: 35px;
+      margin-bottom: 30px;
+      margin-top: 10px;
+    }
+
+    .left-panel img {
+      width: 200px;
+      height: auto;
+      margin-top: 10px;
+    }
+
+    .right-panel {
+      padding: 0 40px;
+    }
+
+    .login-box {
+      padding: 30px;
+      border-radius: 20px;
+      max-width: 500px;
+      margin: auto;
+    }
+
+    .login-box h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 35px;
+    }
+
+    .form-group {
+      margin-bottom: 25px;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 1.2rem;
+    }
+
+    .dummy-input {
+      width: 400px;
+      padding: 20px;
+      border-radius: 30px;
+      background-color: #1c2d33;
+      color: white;
+      font-size: 1rem;
+    }
+
+    .form-options {
+      text-align: right;
+      margin-bottom: 25px;
+      font-size: 1rem;
+    }
+
+    .login-btn {
+      width: 100%;
+      padding: 15px;
+      font-size: 25px;
+      border-radius: 30px;
+      background-color: #1c2d33;
+      color: white;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .new-customer {
+      text-align: center;
+      font-weight: bold;
+      color: #ffd93b;
+      font-size: 1.2rem;
+    }
+
+    @media (max-width: 1024px) {
+  .container {
+    
+    padding: 30px 40px;
+  }
+
+  .left-panel h1 {
+    font-size: 35px;
+  }
+
+  .left-panel p {
+    font-size: 25px;
+  }
+
+  .left-panel img {
+    width: 180px;
+  }
+
+  .right-panel {
+    padding: 0;
+  }
+
+  .login-box {
+    padding: 25px;
+  }
+
+  .dummy-input {
+    width: 100%;
+  }
+}
+@media (max-width: 767px) {
+  .container {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .left-panel h1 {
+    font-size: 35px;
+  }
+
+  .left-panel p {
+    font-size: 28px;
+  }
+
+  .left-panel img {
+    width: 140px;
+  }
+
+  .login-box {
+    padding: 20px;
+  }
+
+  .form-group label {
+    font-size: 20px;
+  }
+
+  .dummy-input {
+    padding: 15px;
+    font-size: 0.95rem;
+  }
+
+  .login-btn {
+    font-size: 20px;
+  }
+
+  .new-customer {
+    font-size: 1rem;
+  }
+}
+    /* FOOTER */
+    .footer {
+      background-color: #40002e;
+      color: white;
+      padding: 30px 40px;
+      text-align: center;
+      border-radius: 25px 25px 0 0;
+    }
+.footer {
+      background-color: #40002e;
+      color: white;
+      padding: 40px 30px;
+      border-radius: 30px 30px 0 0;
+    }
+
+    .footer-container {
+      max-width: 1300px;
+      margin: auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 30px;
+    }
+
+    .footer-column {
+      flex: 1 1 200px;
+    }
+
+    .footer img.logo {
+      width: 120px;
+      margin-bottom: 20px;
+    }
+
+    .footer h3 {
+      font-size: 20px;
+      margin-bottom: 12px;
+      font-weight: bold;
+    }
+
+    .footer ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .footer ul li {
+      margin-bottom: 10px;
+      font-size: 17px;
+    }
+
+    .footer ul li i {
+      margin-right: 8px;
+    }
+
+    .footer .social-icons {
+      margin-top: 10px;
+    }
+
+    .footer .social-icons a {
+      display: inline-block;
+      margin-right: 10px;
+    }
+
+    .footer .social-icons img {
+      width: 35px;
+      height: 35px;
+      border-radius: 8px;
+    }
+
+    .footer-image {
+      width: 140px;
+      border-radius: 10px;
+      margin-bottom: 10px;
+    }
+
+    @media (max-width: 768px) {
+      .footer {
+        padding: 30px 20px;
+      }
+
+      .footer img.logo,
+      .footer-image {
+        width: 100px;
+      }
+    }
+
+    @media (max-width: 500px) {
+      .footer-container {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+      }
+
+      .footer-column {
+        margin-bottom: 25px;
+      }
+
+      .footer .social-icons a {
+        margin: 5px;
+      }
+    }
+   
+  </style>
+</head>
+<body>
+
+     <div class="navbar">
+    <div class="logo">
+      <img src="images/logo.png" alt="Logo">
+    </div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="events.html">Events</a>
+      <a href="about.html">About Us</a>
+      <a href="vendor.html">Become a Vendor</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+    <div class="top-icons">
+      <div class="search-box">
+        <label>Search...</label> 
+        <i class="fas fa-search"></i>
+      </div>
+      <a href="login.html"><i class="fas fa-user user-icon"></i></a>
+    </div>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <div class="container">
+    <!-- Left Side -->
+    <div class="left-panel">
+      <h1>Welcome to Funner Events</h1>
+      <p>"Good to see you again!<br>Let’s get things done."</p>
+      <img src="images/login4.jpg" alt="User Icon" />
+    </div>
+
+    <!--Right Side -->
+    <div class="right-panel">
+      <div class="login-box">
+        <h2>Log in</h2>
+        <div class="form-group">
+          <label>User Name</label>
+          <div class="dummy-input"></div>
+        </div>
+        <div class="form-group">
+          <label>Password</label>
+          <div class="dummy-input"></div>
+        </div>
+        <div class="form-options">Forgot Password</div>
+       <a href="index.html"> <div class="login-btn">Log in</div></a>
+        <div class="new-customer">I Am a New Customer</div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-container">
+
+      <!-- Column 1: Logo -->
+      <div class="footer-column">
+        <img src="images/logo.png" alt="Logo" class="logo" />
+      </div>
+
+      <!-- Column 2: Navigation Links -->
+      <div class="footer-column">
+        <ul>
+          <li><a href="#" style="color: white; text-decoration: none;">Home</a></li>
+          <li><a href="#" style="color: white; text-decoration: none;">Events</a></li>
+          <li><a href="#" style="color: white; text-decoration: none;">Become a Vector</a></li>
+          <li><a href="#" style="color: white; text-decoration: none;">About Us</a></li>
+          <li><a href="#" style="color: white; text-decoration: none;">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Services -->
+      <div class="footer-column">
+        <ul>
+          <li>Our Services</li>
+          <li>Wedding Events</li>
+          <li>Corporate Events</li>
+          <li>Entertainment Events</li>
+          <li>Sports Events</li>
+          <li>All Type Of Family Events</li>
+        </ul>
+      </div>
+
+      <!-- Column 4: Image -->
+      <div class="footer-column">
+        <img src="images/footer image.jpg" alt="Footer Image" class="footer-image" />
+      </div>
+
+      <!-- Column 5: Contact Info -->
+      <div class="footer-column">
+        <h3>Contact:</h3>
+        <ul>
+          <li><i class="fas fa-location-dot"></i>21, Amman Nagar,<br>RMK Road, Karur-26</li>
+          <li><i class="fas fa-phone"></i>Phone: +921556214566</li>
+          <li><i class="fas fa-envelope"></i>E-mail: Funnerevent.in</li>
+        </ul>
+        <h3>Get in Touch</h3>
+        <div class="social-icons">
+          <img src="images/whats-icon.jpg" alt="WhatsApp" />
+          <img src="images/you-icon.png" alt="YouTube" />
+          <img src="images/insta-icon.jpg" alt="Instagram" />
+          <img src="images/fb-icon.png" alt="Facebook" />
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+      <link href="https://fonts.googleapis.com/css2?family=Rokkitt:wght@500;700&display=swap" rel="stylesheet">
+      <link rel="stylesheet" href="css/style.css">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+  .image-container {
+            width: 100%;
+            max-width: 1500px;
+            margin: 0 auto;
+            padding-top: 10px;
+        }
+
+        .image-container img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+.statement {
+            text-align: center;
+            padding: 30px;
+            max-width: 900px;
+            font-size: 23px;
+            line-height: 1.6;
+            color: #3c003c;
+            margin: 0 auto;
+        }
+        
+@media (max-width: 600px) {
+    .statement {
+        padding: 20px;
+        font-size: 16px;
+    }
+}
+@media (min-width: 601px) and (max-width: 991px) {
+    .statement {
+        padding: 25px;
+        font-size: 18px;
+
+    }
+}
+
+@media (min-width: 992px) {
+    .statement {
+        padding: 30px;
+        font-size: 23px;
+    }
+}
+
+ .our-story-section {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 40px 20px;
+      max-width: 1300px;
+      margin: auto;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    .text-content {
+      flex: 1;
+      min-width: 300px;
+      max-width: 600px;
+      text-align: center;
+    }
+
+    .text-content h2 {
+      font-size: 35px;
+      color: #3c003c;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .text-content p {
+      font-size: 20px;
+      line-height: 1.6;
+      color: #3c003c;
+    }
+
+    .image-content {
+      flex: 1;
+      min-width: 280px;
+      max-width: 600px;
+    }
+
+    .image-content img {
+      width: 100%;
+      height: auto;
+      display: block;
+      padding-top: 40px;
+    }
+@media (max-width: 600px) {
+  .our-story-section {
+    flex-direction: column;
+    padding: 30px 15px;
+  }
+
+  .text-content h2 {
+    font-size: 26px;
+  }
+
+  .text-content p {
+    font-size: 16px;
+  }
+
+  .image-content img {
+    padding-top: 20px;
+  }
+}
+@media (min-width: 601px) and (max-width: 991px) {
+  .our-story-section {
+    flex-direction: row;
+    padding: 35px 25px;
+  }
+
+  .text-content h2 {
+    font-size: 30px;
+  }
+
+  .text-content p {
+    font-size: 18px;
+  }
+
+  .image-content img {
+    padding-top: 30px;
+  }
+}
+@media (min-width: 992px) {
+  .our-story-section {
+    flex-direction: row;
+    padding: 40px 40px;
+  }
+
+  .text-content h2 {
+    font-size: 35px;
+  }
+
+  .text-content p {
+    font-size: 20px;
+  }
+
+  .image-content img {
+    padding-top: 40px;
+  }
+}  
+.value-section {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  background-color: #2f3a3c;
+  padding: 50px 20px;
+  flex-wrap: wrap;
+  text-align: center;
+  margin-left: 50px;
+  margin-right: 50px;
+}
+
+.value-card {
+  flex: 1;
+  min-width: 260px;
+  max-width: 400px;
+  color: #ffffff;
+  padding: 20px;
+}
+
+.value-card img {
+  width: 100px;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+.value-card h3 {
+  font-size: 20px;
+  font-weight: bold;
+  color: #f2c94c;
+  margin-bottom: 15px;
+}
+
+.value-card p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #ffffff;
+}
+
+/* Tablet and below */
+@media (max-width: 991px) {
+  .value-section {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .value-card {
+    max-width: 500px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .value-card h3 {
+    font-size: 18px;
+  }
+
+  .value-card p {
+    font-size: 16px;
+  }
+
+  .value-card img {
+    width: 60px;
+  }
+}
+
+.clients-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  max-width: 1300px;
+  margin: auto;
+  padding: 60px 20px;
+  gap: 40px;
+}
+
+.clients-logos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px,1fr));
+  gap: 20px;
+  flex: 1;
+  max-width: 600px;
+  justify-items: center;
+}
+
+.clients-logos img {
+  width: 100px;
+  height: auto;
+  object-fit: contain;
+}
+
+.clients-text {
+  flex: 1;
+  min-width: 300px;
+  max-width: 600px;
+  text-align: center;
+}
+
+.clients-text h2 {
+  font-size: 35px;
+  color: #3c003c;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.clients-text p {
+  font-size: 20px;
+  line-height: 1.6;
+  color: #3c003c;
+}
+@media (max-width: 992px) {
+  .clients-section {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .clients-logos {
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+  }
+}
+@media (max-width: 600px) {
+  .clients-logos img {
+    width: 80px;
+  }
+
+  .clients-text h2 {
+    font-size: 28px;
+  }
+
+  .clients-text p {
+    font-size: 17px;
+  }
+}
+</style>
+</head>
+<body>
+    <header class="navbar">
+    <div class="logo">
+      <img src="images/logo.png" alt="Logo">
+    </div>
+
+    <nav class="nav-links">
+      <a href="index.html" >Home</a>
+      <a href="events.html">Events</a>
+      <a href="about.html" class="active">About Us</a>
+      <a href="vendor.html">Become a Vendor</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+
+    <div class="top-icons">
+      <div class="search-box">
+        <label>Search...</label>
+        <i class="fas fa-search"></i>
+      </div>
+      <a href="login.html"><i class="fas fa-user-circle user-icon"></i></a>
+    </div>
+  </header>
+     <div class="image-container">
+        <img src="images/about1.jpg" alt="Team Photo">
+    </div>
+    <div class="statement">
+        To act as a reliable and experiential event organisation partner for our valued clients and help them put together successful events with the help of our experience, expertise and undying commitment to high service standards.
+    </div>
+
+     <section class="our-story-section">
+    <div class="text-content">
+      <h2>Our Story</h2>
+      <p>
+        At Funner Event, we are committed to going above and beyond to ensure our clients are able to deliver disruptive experiences.
+        We started our journey in the event organisation space over two decades ago. During this time, we have organised delightful
+        events for over 100+ brands.
+      </p>
+    </div>
+    <div class="image-content">
+      <img src="images/about2.jpg" alt="Our Story Image" />
+    </div>
+  </section>
+
+  <section class="value-section">
+  <div class="value-card">
+    <img src="images/about3.png" alt="Star Icon" />
+    <h3><span>To never say never</span></h3>
+    <p>and do our best to deliver on our promises and our clients’ requirements.</p>
+  </div>
+
+  <div class="value-card">
+    <img src="images/about4.png" alt="Puzzle Icon" />
+    <h3><span>To provide turnkey solutions</span></h3>
+    <p>and help our clients navigate through the various aspects of organising successful events.</p>
+  </div>
+
+  <div class="value-card">
+    <img src="images/about5.png" alt="Innovation Icon" />
+    <h3><span>To continuously innovate</span></h3>
+    <p>and help our clients put forth their brand message in new and ever-engaging ways.</p>
+  </div>
+</section>
+
+<section class="clients-section">
+  <div class="clients-logos">
+    <img src="images/about7.jpg" alt="SBI" />
+    <img src="images/about8.jpg" alt="Federal Bank" />
+    <img src="images/about9.png" alt="Indian Express" />
+    <img src="images/about10.png" alt="Indian Terrain" />
+    <img src="images/about11.jpg" alt="LIC" />
+    <img src="images/about12.png" alt="Aditya Birla" />
+    <img src="images/about13.jpg" alt="HealthifyMe" />
+    <img src="images/about14.png" alt="Philips" />
+  </div>
+
+  <div class="clients-text">
+    <h2>Our Clients</h2>
+    <p>
+      Our expertise and commitment to quality have helped us grow in leaps and bounds. Over the past two decades, we have had the pleasure of working with some of the most sought-after brands on the planet:
+    </p>
+  </div>
+</section>
+
+<footer class="footer">
+    <div class="footer-container">
+
+      <!-- Column 1: Logo -->
+      <div class="footer-column">
+        <img src="images/logo.png" alt="Logo" class="logo" />
+      </div>
+
+      <!-- Column 2: Navigation Links -->
+      <div class="footer-column">
+        <ul>
+          <li><a href="#" style="color: white; text-decoration: none;">Home</a></li>
+          <li><a href="#" style="color: white; text-decoration: none;">Events</a></li>
+          <li><a href="#" style="color: white; text-decoration: none;">Become a Vector</a></li>
+          <li><a href="#" style="color: white; text-decoration: none;">About Us</a></li>
+          <li><a href="#" style="color: white; text-decoration: none;">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <ul>
+          <li>Our Services</li>
+          <li>Wedding Events</li>
+          <li>Corporate Events</li>
+          <li>Entertainment Events</li>
+          <li>Sports Events</li>
+          <li>All Type Of Family Events</li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <img src="images/footer image.jpg" alt="Footer Image" class="footer-image" />
+      </div>
+      <div class="footer-column">
+        <h3>Contact:</h3>
+        <ul>
+          <li><i class="fas fa-location-dot"></i>21, Amman Nagar,<br>RMK Road, Karur-26</li>
+          <li><i class="fas fa-phone"></i>Phone: +921556214566</li>
+          <li><i class="fas fa-envelope"></i>E-mail: Funnerevent.in</li>
+        </ul>
+        <h3>Get in Touch</h3>
+        <div class="social-icons">
+          <img src="images/whats-icon.jpg" alt="WhatsApp" />
+          <img src="images/you-icon.png" alt="YouTube" />
+          <img src="images/insta-icon.jpg" alt="Instagram" />
+          <img src="images/fb-icon.png" alt="Facebook" />
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+</html>

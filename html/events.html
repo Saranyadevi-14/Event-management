@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Events</title>
+  <link href="https://fonts.googleapis.com/css2?family=Rokkitt:wght@500;700&display=swap" rel="stylesheet">
+      <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Georgia', serif;
+      background-color: #fff;
+      text-align: center;
+    }
+
+    h2 {
+      font-size: 40px;
+      color: #4b2354;
+      margin-top: 40px;
+      font-weight: bold;
+    }
+
+    .quote {
+      color: #9b1c1c;
+      font-size: 30px;
+      margin-bottom: 40px;
+    }
+
+    .events-wrapper {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+      padding: 20px 30px;
+      align-items: center;
+    }
+
+    .row {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+
+    .event-card {
+      width: 600px;
+      background-color: #f1e4f3;
+      border-radius: 30px;
+      box-shadow: 8px 8px 15px rgba(0, 0, 0, 0.2);
+      padding: 20px;
+      transition: transform 0.3s ease;
+    }
+
+    .event-card:hover {
+      transform: translateY(-6px);
+    }
+
+    .image-wrapper {
+      width: 100%;
+      height: 350px;
+      -webkit-clip-path: url(#cloudClip);
+      clip-path: url(#cloudClip);
+      overflow: hidden;
+    }
+
+    .image-wrapper img {
+      width: 70%;
+      height: 100%;
+      object-fit: cover;
+    }
+    
+
+    .event-title {
+      font-size: 35px;
+      margin-top: 18px;
+      color: #4b2354;
+      font-weight: bold;
+    }
+
+    /* Cloud shape SVG */
+    svg {
+      position: absolute;
+      width: 0;
+      height: 0;
+    }
+
+   @media (max-width: 767px) {
+  .event-card {
+    width: 90%;
+  }
+
+  h2 {
+    font-size: 40px;
+  }
+
+  .quote {
+    font-size: 30px;
+  }
+
+  .image-wrapper {
+    height: 220px;
+  }
+
+  .event-title {
+    font-size: 25px;
+  }
+}
+
+/* Medium Devices - Tablet */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .event-card {
+    width: 80%;
+  }
+
+  h2 {
+    font-size: 40px;
+  }
+
+  .quote {
+    font-size: 30px;
+  }
+
+  .image-wrapper {
+    height: 280px;
+  }
+
+  .event-title {
+    font-size: 30px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .event-card {
+    width: 600px;
+  }
+
+  .image-wrapper {
+    height: 350px;
+  }
+
+  h2 {
+    font-size: 38px;
+  }
+
+  .event-title {
+    font-size: 22px;
+  }
+}
+  </style>
+</head>
+<body>
+       <header class="navbar">
+    <div class="logo">
+      <img src="images/logo.png" alt="Logo">
+    </div>
+
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="events.html" class="active">Events</a>
+      <a href="about.html">About Us</a>
+      <a href="vendor.html">Become a Vendor</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+
+    <div class="top-icons">
+      <div class="search-box">
+        <label>Search....</label>
+        <i class="fas fa-search"></i>
+      </div>
+     <a href="login.html"> <i class="fas fa-user-circle user-icon"></i></a>
+    </div>
+  </header>
+
+
+  <h2>Our Events</h2>
+  <p class="quote">"An event is not over until everyone stops talking about it."</p>
+
+  <!-- Cloud ClipPath -->
+  <svg>
+    <defs>
+      <clipPath id="cloudClip" clipPathUnits="objectBoundingBox">
+        <path d="
+          M0.05,0.4 
+          C0.10,0.1, 0.25,0.05, 0.3,0.2 
+          C0.35,0.0, 0.5,0.1, 0.5,0.2 
+          C0.55,0.0, 0.7,0.1, 0.7,0.25 
+          C0.8,0.1, 0.95,0.2, 0.95,0.4 
+          L0.95,0.6 
+          C0.95,0.8, 0.8,0.9, 0.7,0.75 
+          C0.65,1.0, 0.5,0.9, 0.5,0.8 
+          C0.45,1.0, 0.3,0.9, 0.3,0.8 
+          C0.2,0.9, 0.05,0.8, 0.05,0.6 
+          Z
+        " />
+      </clipPath>
+    </defs>
+  </svg>
+
+  <!-- Cards in rows -->
+  <div class="events-wrapper">
+    
+    <!-- Row 1 -->
+    <div class="row">
+      <div class="event-card">
+        <div class="image-wrapper">
+          <img src="images/part6-8.jpg" alt="Sports">
+        </div>
+        <div class="event-title">Sports Events</div>
+      </div>
+
+      <div class="event-card">
+        <div class="image-wrapper">
+          <img src="images/event2.jpg" alt="Birthday">
+        </div>
+        <div class="event-title">Birthday Events</div>
+      </div>
+    </div>
+
+    <!-- Row 2 -->
+    <div class="row">
+      <div class="event-card">
+        <div class="image-wrapper">
+          <img src="images/event3.jpg" alt="Entertainment">
+        </div>
+        <div class="event-title">Entertainment Events</div>
+      </div>
+
+      <div class="event-card">
+        <div class="image-wrapper">
+         <a href="offering.html"> <img src="images/event4.jpg" alt="Wedding"></a>
+        </div>
+        <div class="event-title">Wedding Events</div>
+      </div>
+    </div>
+
+    <!-- Row 3 -->
+    <div class="row">
+      <div class="event-card">
+        <div class="image-wrapper">
+          <img src="images/event5.jpg" alt="Corporate">
+        </div>
+        <div class="event-title">Corporate Events</div>
+      </div>
+
+      <div class="event-card">
+        <div class="image-wrapper">
+          <img src="images/event6.jpg" alt="Religious">
+        </div>
+        <div class="event-title">Religious Festival Events</div>
+      </div>
+    </div>
+
+    <!-- Row 4 (1 Centered Card) -->
+    <div class="row">
+      <div class="event-card">
+        <div class="image-wrapper">
+          <img src="images/event7.jpg" alt="Family">
+        </div>
+        <div class="event-title">All Types of Religious & Family Events</div>
+      </div>
+    </div>
+
+  </div>
+  <footer class="footer">
+    <div class="footer-container">
+
+      <!-- Column 1: Logo -->
+      <div class="footer-column">
+        <img src="images/logo.png" alt="Logo" class="logo" />
+      </div>
+
+      <!-- Column 2: Navigation Links -->
+      <div class="footer-column">
+        <ul>
+          <li><a href="#" style="color: white; text-decoration: none;">Home</a></li>
+          <li><a href="#" style="color: white; text-decoration: none;">Events</a></li>
+          <li><a href="#" style="color: white; text-decoration: none;">Become a Vector</a></li>
+          <li><a href="#" style="color: white; text-decoration: none;">About Us</a></li>
+          <li><a href="#" style="color: white; text-decoration: none;">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Services -->
+      <div class="footer-column">
+        <ul>
+          <li>Our Services</li>
+          <li>Wedding Events</li>
+          <li>Corporate Events</li>
+          <li>Entertainment Events</li>
+          <li>Sports Events</li>
+          <li>All Type Of Family Events</li>
+        </ul>
+      </div>
+
+      <!-- Column 4: Image -->
+      <div class="footer-column">
+        <img src="images/footer image.jpg" alt="Footer Image" class="footer-image" />
+      </div>
+
+      <!-- Column 5: Contact Info -->
+      <div class="footer-column">
+        <h3>Contact:</h3>
+        <ul>
+          <li><i class="fas fa-location-dot"></i>21, Amman Nagar,<br>RMK Road, Karur-26</li>
+          <li><i class="fas fa-phone"></i>Phone: +921556214566</li>
+          <li><i class="fas fa-envelope"></i>E-mail: Funnerevent.in</li>
+        </ul>
+        <h3>Get in Touch</h3>
+        <div class="social-icons">
+          <img src="images/whats-icon.jpg" alt="WhatsApp" />
+          <img src="images/you-icon.png" alt="YouTube" />
+          <img src="images/insta-icon.jpg" alt="Instagram" />
+          <img src="images/fb-icon.png" alt="Facebook" />
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+</html>
+
+

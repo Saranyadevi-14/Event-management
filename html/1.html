@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu Layout</title>
+<style>
+  body {
+    font-family: 'Georgia', serif;
+    background-color: #f7f2f7;
+    margin: 0;
+    padding: 20px;
+  }
+
+  .menu-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+  }
+
+  .menu-section {
+    background: #e8d6e8;
+    border-radius: 20px;
+    padding: 20px;
+    flex: 1 1 350px;
+    max-width: 500px;
+  }
+
+  .menu-title {
+    font-size: 28px;
+    font-weight: bold;
+    text-align: center;
+    color: #4b003b;
+    margin-bottom: 15px;
+  }
+
+  .menu-content {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 20px;
+  }
+
+  /* Shape styles */
+  .rounded-rect {
+    width: 120px;
+    height: 90px;
+    border-radius: 20px;
+    object-fit: cover;
+  }
+  .oval {
+    width: 120px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+
+  .menu-text {
+    flex: 1;
+  }
+
+  .menu-subtitle {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #4b003b;
+  }
+
+  .menu-text ul {
+    margin: 0;
+    padding-left: 18px;
+    font-size: 16px;
+    color: #4b003b;
+  }
+
+  /* Responsive adjustments */
+  @media (max-width: 768px) {
+    .menu-content {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+    .menu-text ul {
+      padding-left: 0;
+    }
+  }
+</style>
+</head>
+<body>
+
+<div class="menu-container">
+
+  <!-- Section Example -->
+  <div class="menu-section">
+    <div class="menu-title">Breakfast</div>
+
+    <div class="menu-content">
+      <img src="images/veg1.jpg" alt="Idly" class="rounded-rect">
+      <div class="menu-text">
+        <div class="menu-subtitle">Main Dishes</div>
+        <ul>
+          <li>Idly - Sambar</li>
+          <li>Pongal</li>
+          <li>Uppuma</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="menu-content">
+      <img src="images/veg2.jpeg" alt="Poori" class="oval">
+      <div class="menu-text">
+        <ul>
+          <li>Puttu kadalai kari</li>
+          <li>Idiyappam Kuruma</li>
+          <li>Poori Masala</li>
+          <li>Dosa Varieties</li>
+        </ul>
+      </div>
+
+
+    <div class="menu-content">
+      <img src="images/veg3.jpeg" alt="Kesari" class="rounded-rect">
+      <div class="menu-text">
+        <div class="menu-subtitle">Sweets</div>
+        <ul>
+          <li>Pinapple Kesari</li>
+          <li>Carrot Halwa</li>
+          <li>Mysore pak</li>
+          <li>Jilebi</li>
+          <li>Laddu Boonthi</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="menu-container">
+
+  <!-- Section Example -->
+  <div class="menu-section">
+    <div class="menu-title">Breakfast</div>
+
+    <div class="menu-content">
+      <img src="images/veg1.jpg" alt="Idly" class="rounded-rect">
+      <div class="menu-text">
+        <div class="menu-subtitle">Main Dishes</div>
+        <ul>
+          <li>Idly - Sambar</li>
+          <li>Pongal</li>
+          <li>Uppuma</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="menu-content">
+      <img src="images/veg2.jpeg" alt="Poori" class="oval">
+      <div class="menu-text">
+        <ul>
+          <li>Puttu kadalai kari</li>
+          <li>Idiyappam Kuruma</li>
+          <li>Poori Masala</li>
+          <li>Dosa Varieties</li>
+        </ul>
+      </div>
+
+
+    <div class="menu-content">
+      <img src="images/veg3.jpeg" alt="Kesari" class="rounded-rect">
+      <div class="menu-text">
+        <div class="menu-subtitle">Sweets</div>
+        <ul>
+          <li>Pinapple Kesari</li>
+          <li>Carrot Halwa</li>
+          <li>Mysore pak</li>
+          <li>Jilebi</li>
+          <li>Laddu Boonthi</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="menu-container">
+
+  <!-- Section Example -->
+  <div class="menu-section">
+    <div class="menu-title">Breakfast</div>
+
+    <div class="menu-content">
+      <img src="images/veg1.jpg" alt="Idly" class="rounded-rect">
+      <div class="menu-text">
+        <div class="menu-subtitle">Main Dishes</div>
+        <ul>
+          <li>Idly - Sambar</li>
+          <li>Pongal</li>
+          <li>Uppuma</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="menu-content">
+      <img src="images/veg2.jpeg" alt="Poori" class="oval">
+      <div class="menu-text">
+        <ul>
+          <li>Puttu kadalai kari</li>
+          <li>Idiyappam Kuruma</li>
+          <li>Poori Masala</li>
+          <li>Dosa Varieties</li>
+        </ul>
+      </div>
+
+
+    <div class="menu-content">
+      <img src="images/veg3.jpeg" alt="Kesari" class="rounded-rect">
+      <div class="menu-text">
+        <div class="menu-subtitle">Sweets</div>
+        <ul>
+          <li>Pinapple Kesari</li>
+          <li>Carrot Halwa</li>
+          <li>Mysore pak</li>
+          <li>Jilebi</li>
+          <li>Laddu Boonthi</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

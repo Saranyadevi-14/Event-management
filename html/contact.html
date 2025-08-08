@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+      <link href="https://fonts.googleapis.com/css2?family=Rokkitt:wght@500;700&display=swap" rel="stylesheet">
+      <link rel="stylesheet" href="css/style.css">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+.contact-section {
+  text-align: center;
+  padding: 40px 20px;
+  font-family: 'Georgia', serif;
+}
+
+.contact-banner {
+  position: relative;
+  max-width: 1800px;
+  margin: auto;
+  overflow: hidden;
+}
+
+.contact-banner img {
+  width: 100%;
+  height: 450px;
+  display: block;
+}
+.form-section {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px 30px;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    .left-content {
+      flex: 1;
+      max-width: 500px;
+    }
+
+    .left-content p {
+      font-size: 24px;
+      line-height: 1.6;
+    }
+
+    .left-content a {
+      color: #4b32c3;
+      text-decoration: none;
+    }
+
+    .form-container {
+      flex: 1;
+      max-width: 600px;
+      width: 100%;
+    }
+
+    .form-container h2 {
+      font-size: 38px;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .form-field {
+      width: 100%;
+      border: 2px solid #3c003c;
+      border-radius: 15px;
+      padding: 14px 16px;
+      font-size: 18px;
+      margin-bottom: 20px;
+    }
+
+    .form-field.textarea {
+      height: 130px;
+      resize: none;
+    }
+
+     .checkbox-row {
+      display: flex;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+
+    .checkbox-fake {
+      width: 25px;
+      height: 25px;
+      border: 2px solid #3c003c;
+      border-radius: 6px;
+      background: #fff;
+      margin-right: 10px;
+    }
+
+    .checkbox-label {
+      font-size: 16px;
+    }
+
+    .captcha-fake {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: #fff;
+      border: 2px solid #3c003c;
+      border-radius: 10px;
+      padding: 12px 16px;
+      margin-bottom: 30px;
+      font-size: 18px;
+    }
+
+    .captcha-fake img {
+      width: 40px;
+      height: auto;
+    }
+
+
+    .submit-btn {
+      background: #3c003c;
+      color: #fff;
+      font-size: 18px;
+      font-weight: 600;
+      border: none;
+      border-radius: 15px;
+      width: 100%;
+      padding: 14px;
+      cursor: pointer;
+    }
+
+   
+@media (max-width: 480px) {
+  .form-container {
+    padding: 10px 10px;
+  }
+
+  .form-container h2 {
+    font-size: 22px;
+  }
+
+  .form-container p {
+    font-size: 16px;
+  }
+
+  .form-field {
+    font-size: 16px;
+    padding: 10px 14px;
+  }
+
+  .captcha-fake {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 16px;
+  }
+
+  .captcha-fake img {
+    align-self: flex-end;
+  }
+
+  .submit-btn {
+    font-size: 16px;
+  }
+}
+
+/* Tablet: 481px to 768px */
+@media (max-width: 768px) {
+  .form-container {
+    padding: 35px 25px;
+  }
+
+  .form-container h2 {
+    font-size: 24px;
+  }
+
+  .form-container p {
+    font-size: 17px;
+  }
+
+  .form-field {
+    font-size: 17px;
+    padding: 11px 15px;
+  }
+
+  .captcha-fake {
+    font-size: 17px;
+  }
+
+  .submit-btn {
+    font-size: 17px;
+  }
+}
+
+ .office-section {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 40px;
+      text-align: center;
+      padding: 40px;
+    }
+
+    .office-left {
+      flex: 1;
+      min-width: 280px;
+      text-align: center;
+      padding: 30px;
+    }
+
+    .office-left h2 {
+      font-size: 28px;
+      margin-bottom: 10px;
+      border-bottom: 2px solid #444;
+      padding-bottom: 8px;
+      width: fit-content;
+      margin: 0 auto;
+    }
+
+    .office-left p {
+      font-size: 20px;
+      margin: 12px 0;
+      line-height: 1.6;
+    }
+
+    .office-right {
+      flex: 1;
+      min-width: 300px;
+      text-align: center;
+    }
+
+    .office-right img {
+      width: 100%;
+      max-width: 600px;
+      border-radius: 10px;
+
+    }
+
+    .get-direction-btn {
+      display: block;
+      background-color: #3c003c;
+      color: white;
+      font-size: 20px;
+      font-weight: bold;
+      padding: 14px 30px;
+      margin: 0 auto;
+      border: none;
+      border-radius: 18px;
+      cursor: pointer;
+      text-align: center;
+      margin-top: 20px;
+      margin-bottom: 20px;
+    }
+
+    /* =================== RESPONSIVE =================== */
+    @media (max-width: 992px) {
+      .office-left h2 {
+        font-size: 24px;
+      }
+
+      .office-left p {
+        font-size: 18px;
+      }
+
+      .get-direction-btn {
+        font-size: 18px;
+        padding: 12px 24px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .office-section {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+
+      .office-left, .office-right {
+        width: 100%;
+        max-width: 100%;
+      }
+
+      .office-left h2 {
+        margin: 0 auto 10px;
+      }
+
+      .office-left p {
+        font-size: 16px;
+      }
+
+      .get-direction-btn {
+        font-size: 16px;
+        padding: 10px 20px;
+      }
+    }
+
+</style>
+</head>
+<body>
+    <header class="navbar">
+    <div class="logo">
+      <img src="images/logo.png" alt="Logo">
+    </div>
+
+    <nav class="nav-links">
+      <a href="index.html" >Home</a>
+      <a href="events.html">Events</a>
+      <a href="about.html">About Us</a>
+      <a href="vendor.html">Become a Vendor</a>
+      <a href="contact.html" class="active">Contact Us</a>
+    </nav>
+
+    <div class="top-icons">
+      <div class="search-box">
+        <label>Search...</label>
+        <i class="fas fa-search"></i>
+      </div>
+      <a href="login.html"><i class="fas fa-user-circle user-icon"></i></a>
+    </div>
+  </header>
+  <section class="contact-section">
+  <div class="contact-banner">
+    <img src="images/contact1.jpg" alt="Vendor Registration Banner" />
+  </div>
+  </section>
+
+  <section class="form-section">
+    <div class="left-content">
+      <p>
+        Fill out this form and a member of our support team will 
+        <a href="#">contact you in 24 hours</a>
+      </p>
+    </div>
+
+    <div class="form-container">
+      <h2>Contact Us</h2>
+        <div class="form-field">Name</div>
+      <div class="form-field">E mail</div>
+      <div class="form-field">Mobile No</div>
+      <div class="form-field textarea">Message</div>
+
+      <div class="checkbox-row">  
+      </div>
+
+      <div class="captcha-fake">
+        <div>
+          <div style="display: flex; align-items: center;">
+            <div style="width: 22px; height: 22px; border: 3px solid #000; margin-right: 10px;"></div>
+            I Am Not a Robot
+          </div>
+        </div>
+        <img src="https://www.gstatic.com/recaptcha/api2/logo_48.png" alt="captcha" />
+      </div>
+      <button class="submit-btn">Contact Us</button>
+    </div>
+  </section>
+
+   <section class="office-section">
+    <div class="office-left">
+      <h2>OUR OFFICE</h2>
+      <p>E-mail - funnerevent.in</p>
+      <p>Contact - +91 9865321470</p>
+      <p>
+        21, Amman Nagar,<br/>
+        RMK Road,<br/>
+        KArur-26
+      </p>
+    </div>
+
+    <div class="office-right">
+      <img src="images/contact2.jpg" alt="Map Location">
+       <button class="get-direction-btn">Get Direction</button>
+    </div>
+     
+  </section>
+  
+<footer class="footer">
+    <div class="footer-container">
+
+      <!-- Column 1: Logo -->
+      <div class="footer-column">
+        <img src="images/logo.png" alt="Logo" class="logo" />
+      </div>
+
+      <!-- Column 2: Navigation Links -->
+      <div class="footer-column">
+        <ul>
+          <li><a href="#" style="color: white; text-decoration: none;">Home</a></li>
+          <li><a href="#" style="color: white; text-decoration: none;">Events</a></li>
+          <li><a href="#" style="color: white; text-decoration: none;">Become a Vector</a></li>
+          <li><a href="#" style="color: white; text-decoration: none;">About Us</a></li>
+          <li><a href="#" style="color: white; text-decoration: none;">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <ul>
+          <li>Our Services</li>
+          <li>Wedding Events</li>
+          <li>Corporate Events</li>
+          <li>Entertainment Events</li>
+          <li>Sports Events</li>
+          <li>All Type Of Family Events</li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <img src="images/footer image.jpg" alt="Footer Image" class="footer-image" />
+      </div>
+      <div class="footer-column">
+        <h3>Contact:</h3>
+        <ul>
+          <li><i class="fas fa-location-dot"></i>21, Amman Nagar,<br>RMK Road, Karur-26</li>
+          <li><i class="fas fa-phone"></i>Phone: +921556214566</li>
+          <li><i class="fas fa-envelope"></i>E-mail: Funnerevent.in</li>
+        </ul>
+        <h3>Get in Touch</h3>
+        <div class="social-icons">
+          <img src="images/whats-icon.jpg" alt="WhatsApp" />
+          <img src="images/you-icon.png" alt="YouTube" />
+          <img src="images/insta-icon.jpg" alt="Instagram" />
+          <img src="images/fb-icon.png" alt="Facebook" />
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+</html>
